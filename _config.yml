@@ -1,0 +1,6 @@
+title: "Men’s Wellbeing Compass"
+description: "Practical men’s health and wellbeing education."
+plugins:
+  - jekyll-github-metadata
+exclude:
+  - README.md

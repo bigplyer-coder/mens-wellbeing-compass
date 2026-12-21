@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ '/' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/articles.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/sleep-and-daytime-energy.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/returning-to-movement.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/mens-sexual-health-conversation.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/prostate-and-urinary-symptoms.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/making-room-for-mental-health.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/reading-vitality-product-claims.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/supplement-label-checklist.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/weight-calculator.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/about.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/contact.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/privacy-policy.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+  <url><loc>{{ '/disclaimer.html' | absolute_url | replace_first: 'http://', 'https://' | xml_escape }}</loc></url>
+</urlset>

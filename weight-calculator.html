@@ -1,0 +1,33 @@
+---
+layout: null
+permalink: /weight-calculator.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weight Change Calculator | Wellbeing Compass</title>
+<meta name="description" content="Compare two previously recorded weight measurements in kg or lb with a private browser-based calculator.">
+<link rel="canonical" href="{{ page.url | absolute_url | replace_first: 'http://', 'https://' }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Weight Change Calculator | Wellbeing Compass">
+<meta property="og:description" content="Compare two previously recorded weight measurements in kg or lb with a private browser-based calculator.">
+<meta property="og:url" content="{{ page.url | absolute_url | replace_first: 'http://', 'https://' }}">
+<meta property="og:site_name" content="Men’s Wellbeing Compass">
+<meta property="og:image" content="{{ '/assets/riverside-men.webp' | absolute_url | replace_first: 'http://', 'https://' }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/compass.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Weight Change Calculator | Wellbeing Compass", "description": "Compare two previously recorded weight measurements in kg or lb with a private browser-based calculator.", "url": "{{ page.url | absolute_url | replace_first: 'http://', 'https://' }}", "publisher": {"@type": "Organization", "name": "Men’s Wellbeing Compass"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><nav class="nav wrap" aria-label="Main navigation">
+<a class="brand" href="./"><span class="mark" aria-hidden="true">✳</span><span>Men’s Wellbeing<br><b>Compass</b></span></a>
+<div class="nav-links"><a href="./">Home</a><a href="./#guide">Health guide</a><a href="articles.html">Articles</a><a href="about.html">About</a></div>
+<a class="nav-tool" href="weight-calculator.html">Weight calculator ↗</a>
+</nav></header>
+<main id="main"><section class="page-intro wrap"><h1>Weight change calculator</h1><p>Compare two real measurements in kilograms or pounds. No weight targets or forecasts.</p></section><section class="wrap calculator"><form id="weight-form"><div class="measurement-grid"><fieldset><legend>Earlier reading</legend><label for="date-a">Date</label><input type="date" id="date-a" required><label for="weight-a">Measured weight</label><div class="input-row"><input type="number" id="weight-a" min="0.01" step="any" placeholder="e.g. 78.5" required><select aria-label="Earlier reading unit" id="unit-a"><option value="kg">kg</option><option value="lb">lb</option></select></div></fieldset><fieldset><legend>Later reading</legend><label for="date-b">Date</label><input type="date" id="date-b" required><label for="weight-b">Measured weight</label><div class="input-row"><input type="number" id="weight-b" min="0.01" step="any" placeholder="e.g. 79" required><select aria-label="Later reading unit" id="unit-b"><option value="kg">kg</option><option value="lb">lb</option></select></div></fieldset></div><div class="actions"><button class="button" type="submit">Compare readings</button><button type="reset" class="secondary">Clear</button></div><p id="calc-status" role="status" aria-live="polite"></p></form><div class="result" id="result" hidden><h2>Recorded difference</h2><div class="result-value" id="diff-kg"></div><p id="diff-lb"></p><p id="elapsed"></p></div><p class="note">Calculations are local to this browser. A difference on a scale does not establish a change in body composition. Speak to a clinician about unexplained weight changes. You can skip weighing yourself if tracking is unhelpful.</p></section><script src="assets/calculator.js" defer></script></main>
+<footer><div class="wrap footer-inner"><div><a class="brand footer-brand" href="./"><span class="mark" aria-hidden="true">✳</span><span>Men’s Wellbeing<br><b>Compass</b></span></a><p>General health education, not individual medical advice.</p></div><nav aria-label="Footer navigation"><a href="about.html">About Us</a><a href="contact.html">Contact Us</a><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a></nav></div></footer>
+</body></html>
