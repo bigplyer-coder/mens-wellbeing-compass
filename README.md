@@ -8,4 +8,4 @@ Ready for GitHub Pages (Jekyll, no custom workflow required).
 6. Before publication, add your real editorial contact details and review the privacy and disclaimer pages for your actual operations and applicable requirements.
 7. Bing verification and IndexNow files must be issued for the new website. Do not reuse old Wix/Cloudflare keys. If issued for the project path, place them in this repository root and verify the public file URL. IndexNow supports a keyLocation inside the project path; check scope. A host-root verification method may not be available with a project site; use a supported Bing verification method for your property.
 No paid-link relationship is assumed. If compensated links exist, disclose the relationship and apply rel="sponsored". No statement of independent medical review is made.
-GitHub Pages deployment...
+GitHub Pages deployment
